@@ -3,6 +3,7 @@ import { ArrowRight, ChevronRight } from "lucide-react";
 import { usePageTitle } from "@/hooks/use-page-title";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout";
+import { HorizontalAd } from "@/components/adsense-ad";
 import { getCategoryBySlug } from "@/lib/calculator-data";
 
 export default function CategoryPage() {
@@ -39,6 +40,8 @@ export default function CategoryPage() {
             <p className="text-muted-foreground text-sm md:text-base max-w-xl">{category.description}</p>
           </div>
         </div>
+
+        <HorizontalAd className="my-4" />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {category.calculators.map((calc) => (

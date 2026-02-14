@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { ChevronRight } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { HorizontalAd, InArticleAd } from "@/components/adsense-ad";
 
 interface FAQ {
   question: string;
@@ -65,6 +66,8 @@ export function CalculatorLayout({
         </div>
       </div>
 
+      <HorizontalAd />
+
       {tableSection && (
         <div className="mb-10">
           {tableSection}
@@ -86,12 +89,16 @@ export function CalculatorLayout({
           </div>
         </section>
 
+        <InArticleAd />
+
         <section>
           <h2 className="text-xl font-semibold mb-3">Understanding {title.replace(" Calculator", "")}</h2>
           <div className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
             {longFormContent}
           </div>
         </section>
+
+        <InArticleAd />
 
         <section>
           <h2 className="text-xl font-semibold mb-3">Frequently Asked Questions</h2>

@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Layout } from "@/components/layout";
+import { HorizontalAd } from "@/components/adsense-ad";
 import { categories, getAllCalculators } from "@/lib/calculator-data";
 
 export default function Home() {
@@ -85,6 +86,10 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <HorizontalAd />
+      </div>
+
       <section className="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-16">
         <div className="flex items-center gap-2 mb-2">
           <TrendingUp className="h-5 w-5 text-primary" />
@@ -123,6 +128,10 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <HorizontalAd />
+      </div>
 
       <section className="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-14">
         <h2 className="text-xl md:text-2xl font-bold mb-2">All Calculators</h2>
