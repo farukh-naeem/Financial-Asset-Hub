@@ -43,13 +43,19 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-about">About Us</span>
+                <Link href="/about">
+                  <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-about">About Us</span>
+                </Link>
               </li>
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-contact">Contact</span>
+                <Link href="/contact">
+                  <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-contact">Contact</span>
+                </Link>
               </li>
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-privacy">Privacy Policy</span>
+                <Link href="/privacy">
+                  <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-privacy">Privacy Policy</span>
+                </Link>
               </li>
             </ul>
           </div>

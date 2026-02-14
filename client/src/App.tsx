@@ -16,6 +16,9 @@ import BlogList from "@/pages/blog";
 import BlogPostPage from "@/pages/blog-post";
 import AdminLogin from "@/pages/admin-login";
 import AdminDashboard from "@/pages/admin-dashboard";
+import About from "@/pages/about";
+import Contact from "@/pages/contact";
+import Privacy from "@/pages/privacy";
 
 function Router() {
   return (
@@ -33,6 +36,9 @@ function Router() {
       <Route path="/personal-finance-calculators" component={CategoryPage} />
       <Route path="/blog" component={BlogList} />
       <Route path="/blog/:slug" component={BlogPostPage} />
+      <Route path="/about" component={About} />
+      <Route path="/contact" component={Contact} />
+      <Route path="/privacy" component={Privacy} />
       <Route path="/admin/login" component={AdminLogin} />
       <Route path="/admin" component={AdminDashboard} />
       <Route component={NotFound} />
