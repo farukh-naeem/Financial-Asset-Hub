@@ -1,0 +1,259 @@
+🔥 MASTER PROMPT — Financial Calculator Website
+
+Build a modern, responsive financial calculator website similar in structure and usability to Calculator.net’s financial calculator section.
+
+The website must be:
+
+• Clean
+• Fast
+• SEO-friendly
+• Mobile-first
+• Scalable
+• Production-ready
+
+🎯 Project Goal
+
+Create a multi-page financial calculator platform that includes categorized calculators, instant calculations, chart visualizations, and explanation sections.
+
+The site should feel professional, trustworthy, and optimized for organic traffic.
+
+🏗️ Tech Stack Requirements
+
+Frontend:
+
+Next.js (App Router preferred)
+
+TypeScript
+
+TailwindCSS
+
+Responsive design (mobile-first)
+
+Charts:
+
+Use Chart.js or Recharts for visualizations
+
+SEO:
+
+Each calculator must have:
+
+Unique meta title
+
+Meta description
+
+Structured headings (H1, H2, H3)
+
+Clean URL structure (e.g., /mortgage-calculator)
+
+No backend required initially — calculations should run client-side.
+
+📂 Website Structure
+Homepage
+
+Sections:
+
+Hero Section:
+
+Title: “Free Financial Calculators”
+
+Subtitle explaining value
+
+Search bar to find calculators
+
+Category Grid:
+
+Mortgage & Real Estate
+
+Loan Calculators
+
+Investment Calculators
+
+Retirement Calculators
+
+Tax & Income Calculators
+
+Personal Finance
+
+Each category should link to its own page.
+
+📑 Category Page Example
+
+URL: /mortgage-calculators
+
+Include:
+
+Title
+
+Short description
+
+List of calculators with short summaries
+
+Clean card layout
+
+🧮 Individual Calculator Page Structure
+
+Example: /mortgage-calculator
+
+Layout:
+
+Left Side:
+
+Input fields
+
+Clear labels
+
+Tooltips for guidance
+
+Right Side:
+
+Calculation result
+
+Breakdown table
+
+Amortization schedule (if applicable)
+
+Graph visualization
+
+Below:
+
+Formula explanation
+
+Example calculation
+
+FAQs section (3–5 questions)
+
+📊 Required Calculators for MVP
+
+Mortgage Calculator
+
+Loan amount
+
+Interest rate
+
+Term
+
+Down payment
+
+Property tax (optional)
+
+Insurance (optional)
+
+Loan Payment Calculator
+
+Compound Interest Calculator
+
+Retirement Savings Calculator
+
+Simple Savings Calculator
+
+Each must:
+
+Validate inputs
+
+Show formatted currency output
+
+Include chart visualization
+
+Display formula used
+
+🎨 Design Requirements
+
+White or light background
+
+Soft shadows
+
+Rounded cards
+
+Professional typography
+
+Smooth hover animations
+
+Sticky top navigation
+
+Footer with:
+
+About
+
+Disclaimer
+
+Contact
+
+🔎 SEO & Growth Optimization
+
+Each calculator page must include:
+
+Long-form explanation (500+ words)
+
+Financial keywords
+
+Structured FAQ schema
+
+Optimized title tags
+
+Add:
+
+Sitemap generation
+
+Robots.txt
+
+📱 Mobile UX
+
+Inputs stacked vertically
+
+Sticky result summary at bottom
+
+Large tap-friendly buttons
+
+Smooth scrolling
+
+📈 Future Scalability
+
+Code must be modular so new calculators can be added easily using reusable calculator components.
+
+Create a reusable:
+
+<CalculatorLayout />
+<InputField />
+<ResultCard />
+<ChartComponent />
+🔐 Trust & Compliance
+
+Add:
+
+Financial disclaimer at bottom
+
+Clear statement: “For informational purposes only”
+
+🚀 Performance
+
+Lazy load charts
+
+Optimize images
+
+Lighthouse score target: 90+
+
+🧠 Bonus Features (If Possible)
+
+Dark mode toggle
+
+Save calculation as PDF
+
+Compare two scenarios
+
+Share result link
+
+🎯 Output Required From Tool
+
+The tool should generate:
+
+Full project structure
+
+All pages
+
+Functional calculation logic
+
+Clean UI
+
+SEO-ready content
+
+Production-ready code
