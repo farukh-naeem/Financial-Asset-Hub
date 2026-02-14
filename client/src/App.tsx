@@ -12,6 +12,10 @@ import LoanPaymentCalculator from "@/pages/loan-payment-calculator";
 import CompoundInterestCalculator from "@/pages/compound-interest-calculator";
 import RetirementSavingsCalculator from "@/pages/retirement-savings-calculator";
 import SimpleSavingsCalculator from "@/pages/simple-savings-calculator";
+import BlogList from "@/pages/blog";
+import BlogPostPage from "@/pages/blog-post";
+import AdminLogin from "@/pages/admin-login";
+import AdminDashboard from "@/pages/admin-dashboard";
 
 function Router() {
   return (
@@ -27,6 +31,10 @@ function Router() {
       <Route path="/investment-calculators" component={CategoryPage} />
       <Route path="/retirement-calculators" component={CategoryPage} />
       <Route path="/personal-finance-calculators" component={CategoryPage} />
+      <Route path="/blog" component={BlogList} />
+      <Route path="/blog/:slug" component={BlogPostPage} />
+      <Route path="/admin/login" component={AdminLogin} />
+      <Route path="/admin" component={AdminDashboard} />
       <Route component={NotFound} />
     </Switch>
   );

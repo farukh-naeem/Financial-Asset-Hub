@@ -35,16 +35,21 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-medium text-sm mb-3">Company</h3>
+            <h3 className="font-medium text-sm mb-3">Resources</h3>
             <ul className="space-y-2">
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">About Us</span>
+                <Link href="/blog">
+                  <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-blog">Blog</span>
+                </Link>
               </li>
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">Contact</span>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-about">About Us</span>
               </li>
               <li>
-                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">Privacy Policy</span>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-contact">Contact</span>
+              </li>
+              <li>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid="link-footer-privacy">Privacy Policy</span>
               </li>
             </ul>
           </div>

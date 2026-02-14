@@ -44,6 +44,16 @@ export function Navigation() {
               More
             </Button>
           </Link>
+          <Link href="/blog">
+            <Button
+              variant="ghost"
+              size="sm"
+              className={location === "/blog" || location.startsWith("/blog/") ? "bg-accent" : ""}
+              data-testid="link-nav-blog"
+            >
+              Blog
+            </Button>
+          </Link>
         </nav>
 
         <div className="flex items-center gap-1">
@@ -76,6 +86,16 @@ export function Navigation() {
                 </Button>
               </Link>
             ))}
+            <Link href="/blog">
+              <Button
+                variant="ghost"
+                className="w-full justify-start"
+                onClick={() => setMobileOpen(false)}
+                data-testid="link-mobile-blog"
+              >
+                Blog
+              </Button>
+            </Link>
           </nav>
         </div>
       )}
