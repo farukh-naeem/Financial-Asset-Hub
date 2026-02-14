@@ -1,0 +1,68 @@
+import { Link } from "wouter";
+import { Calculator } from "lucide-react";
+import { categories } from "@/lib/calculator-data";
+
+export function Footer() {
+  return (
+    <footer className="border-t bg-card">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div>
+            <div className="flex items-center gap-2 mb-3">
+              <div className="flex items-center justify-center w-7 h-7 rounded-md bg-primary text-primary-foreground">
+                <Calculator className="h-3.5 w-3.5" />
+              </div>
+              <span className="font-semibold">FinCalc</span>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              Free online financial calculators for mortgages, loans, investments, retirement, and more.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-medium text-sm mb-3">Calculators</h3>
+            <ul className="space-y-2">
+              {categories.map((cat) => (
+                <li key={cat.slug}>
+                  <Link href={`/${cat.slug}`}>
+                    <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors" data-testid={`link-footer-${cat.id}`}>
+                      {cat.name}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-medium text-sm mb-3">Company</h3>
+            <ul className="space-y-2">
+              <li>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">About Us</span>
+              </li>
+              <li>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">Contact</span>
+              </li>
+              <li>
+                <span className="text-sm text-muted-foreground cursor-pointer hover:text-foreground transition-colors">Privacy Policy</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="font-medium text-sm mb-3">Disclaimer</h3>
+            <p className="text-xs text-muted-foreground leading-relaxed">
+              The calculators provided on this website are for informational and educational purposes only. Results are estimates and should not be considered financial advice. Please consult a qualified financial advisor for personalized guidance.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-8 pt-6 border-t">
+          <p className="text-xs text-muted-foreground text-center">
+            &copy; {new Date().getFullYear()} FinCalc. All rights reserved. For informational purposes only.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
