@@ -25,18 +25,18 @@ const categoryContent: Record<string, CategoryContent> = {
     learnMore: "Use our Mortgage Calculator to estimate your monthly payment, view a full amortization schedule, and see a cost breakdown chart that shows how much goes to principal, interest, taxes, and insurance over the life of your loan.",
   },
   "loan-calculators": {
-    intro: "Whether you are financing a car, consolidating debt, or covering an unexpected expense, understanding the true cost of a loan is critical. Our loan calculators let you compare different interest rates and repayment terms so you can see exactly how much you will pay each month and in total. Use these tools to find the most affordable borrowing option and create a plan to become debt-free faster.",
+    intro: "Whether you are financing a car, consolidating debt, or covering an unexpected expense, understanding the true cost of a loan is critical. Our suite of loan calculators covers general loan payments, early repayment strategies with extra payments, and specialized auto loan calculations. Use these tools to compare interest rates, repayment terms, and payoff strategies so you can find the most affordable path to becoming debt-free.",
     tips: [
       "The shorter the loan term, the less total interest you will pay — but make sure the monthly payment fits comfortably in your budget.",
       "Check your credit score before applying. A higher score typically qualifies you for lower interest rates, saving you hundreds or thousands.",
-      "Make extra payments toward the principal when you can. Even small additional amounts reduce your total interest and shorten the payoff timeline.",
-      "Watch out for prepayment penalties. Some lenders charge fees for paying off a loan early, which can offset the savings from extra payments.",
+      "Use our Loan Repayment Calculator to see how even small extra monthly payments can save thousands in interest and shorten your loan term.",
+      "When financing a car, remember to factor in sales tax, dealer fees, and your trade-in value — our Car Loan Calculator handles all of these.",
       "Compare the Annual Percentage Rate (APR), not just the interest rate. APR includes fees and gives a more accurate picture of total borrowing cost.",
     ],
-    learnMore: "Use our Loan Payment Calculator to calculate monthly payments for any fixed-rate loan. See a visual breakdown of how each payment splits between principal and interest over the life of the loan.",
+    learnMore: "Start with our Loan Payment Calculator for general loan estimates, use the Loan Repayment Calculator to plan an early payoff strategy, or try the Car Loan Calculator for detailed auto financing calculations.",
   },
   "investment-calculators": {
-    intro: "Investing is one of the most effective ways to build wealth over time. The key is understanding how compound interest works — earning returns not just on your original investment, but on the accumulated interest from previous periods. Our investment calculators help you project the growth of your portfolio, compare the impact of different contribution amounts, and see how time and compounding frequency affect your long-term returns.",
+    intro: "Investing is one of the most effective ways to build wealth over time. Our investment calculators help you understand compound interest, project portfolio growth, and calculate your actual return on investment. Whether you are planning long-term contributions or evaluating past investment performance, these tools give you the numbers you need to make confident decisions.",
     tips: [
       "Start investing as early as possible. Thanks to compound interest, time is the single most powerful factor in building wealth.",
       "Diversify your portfolio across asset classes (stocks, bonds, real estate) to reduce risk while maintaining growth potential.",
@@ -44,10 +44,10 @@ const categoryContent: Record<string, CategoryContent> = {
       "Reinvest your dividends and interest to maximize the compounding effect. Automatic reinvestment keeps your money working for you.",
       "Stay consistent with regular contributions regardless of market conditions. Dollar-cost averaging helps smooth out the impact of market volatility.",
     ],
-    learnMore: "Use our Compound Interest Calculator to see how your investments grow over time. Adjust your initial investment, monthly contributions, interest rate, and compounding frequency to explore different scenarios.",
+    learnMore: "Use our Compound Interest Calculator to project long-term growth, or try the Investment Return Calculator to evaluate the performance of existing investments and compare annualized returns.",
   },
   "retirement-calculators": {
-    intro: "Retirement planning is a long-term process that requires careful thought and regular review. The earlier you start, the more time your savings have to grow through compound interest. Our retirement calculators help you project how your savings will accumulate over the years, determine whether you are on track to meet your goals, and calculate how much more you may need to contribute each month to reach your target retirement nest egg.",
+    intro: "Planning for retirement and future education costs requires foresight and consistent saving. Our calculators help you project how your savings will accumulate over the years, determine whether you are on track to meet your retirement goals, and estimate how much you need to save for college tuition. Start early, contribute consistently, and let compound interest work in your favor.",
     tips: [
       "Contribute at least enough to your employer's 401(k) to get the full company match — it is essentially free money added to your retirement savings.",
       "Use the 4% rule as a starting point: multiply your desired annual retirement income by 25 to estimate how much you need saved.",
@@ -55,18 +55,18 @@ const categoryContent: Record<string, CategoryContent> = {
       "Consider a Roth IRA for tax-free withdrawals in retirement, especially if you expect to be in a higher tax bracket later.",
       "Review and rebalance your retirement portfolio at least once a year to maintain your target asset allocation as you age.",
     ],
-    learnMore: "Use our Retirement Savings Calculator to estimate your savings at retirement. See whether you are on track to meet your goal and find out exactly how much you need to save each month to get there.",
+    learnMore: "Use our Retirement Savings Calculator to project your nest egg growth and check if you are on track, or try the College Savings Calculator to plan for education costs with tuition inflation factored in.",
   },
   "personal-finance-calculators": {
-    intro: "Good personal finance habits start with understanding where your money goes and setting clear savings goals. Whether you are building an emergency fund, saving for a vacation, or putting money aside for a major purchase, knowing how your savings grow over time helps you stay motivated and on track. Our personal finance calculators make it easy to project your savings growth with regular deposits and compound interest.",
+    intro: "Good personal finance starts with understanding your money — from savings growth and credit health to tax obligations and borrowing capacity. Our comprehensive suite of personal finance calculators helps you set savings goals, estimate your credit score, calculate your debt-to-income ratio, project tax obligations, and plan your financial future with confidence.",
     tips: [
       "Build an emergency fund that covers 3 to 6 months of essential living expenses before focusing on other savings goals.",
-      "Follow the 50/30/20 rule: allocate 50% of income to needs, 30% to wants, and 20% to savings and debt repayment.",
-      "Automate your savings by setting up recurring transfers from checking to savings on each payday. What you do not see, you do not spend.",
-      "Shop around for high-yield savings accounts. Online banks often offer rates 10 to 50 times higher than traditional brick-and-mortar banks.",
-      "Set specific, measurable savings goals with deadlines. Knowing exactly how much you need and when helps you calculate the required monthly contribution.",
+      "Check your debt-to-income ratio before applying for a loan — lenders typically prefer a back-end DTI below 36%.",
+      "Use our Credit Score Calculator to understand which factors impact your score most and where to focus improvement efforts.",
+      "Set specific savings goals with deadlines using our Savings Goal Calculator to know exactly how much to save each month.",
+      "Estimate your tax obligation throughout the year to avoid surprises at tax time — our Tax Calculator uses current federal brackets.",
     ],
-    learnMore: "Use our Simple Savings Calculator to project how your savings will grow with regular monthly deposits. See how different interest rates and time horizons affect your final balance.",
+    learnMore: "Explore our full collection: Simple Savings Calculator for deposit growth, Savings Goal Calculator for target planning, Credit Score Calculator for score estimation, Debt-to-Income Calculator for loan readiness, and Tax Calculator for federal tax estimates.",
   },
 };
 
