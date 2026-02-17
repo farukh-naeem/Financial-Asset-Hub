@@ -15,6 +15,7 @@ export const blogPosts = pgTable("blog_posts", {
   slug: text("slug").notNull().unique(),
   excerpt: text("excerpt").notNull(),
   content: text("content").notNull(),
+  metaTitle: text("meta_title"),
   metaDescription: text("meta_description").notNull(),
   coverImage: text("cover_image"),
   published: boolean("published").notNull().default(false),
