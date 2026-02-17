@@ -42,7 +42,7 @@ export function AdSenseAd({
   }, []);
 
   return (
-    <div className={`ad-container my-4 ${className}`} data-testid="ad-unit">
+    <div className={`ad-container my-4 overflow-hidden max-w-full ${className}`} data-testid="ad-unit">
       <div className="text-center">
         <span className="text-[10px] text-muted-foreground/50 uppercase tracking-wider">
           Advertisement
@@ -54,6 +54,8 @@ export function AdSenseAd({
         style={{
           display: "block",
           textAlign: "center",
+          maxWidth: "100%",
+          overflow: "hidden",
         }}
         data-ad-client="ca-pub-0000000000000000"
         data-ad-slot={adSlot}
@@ -387,8 +389,8 @@ export function StickyFooterAd() {
       className="fixed bottom-0 left-0 right-0 z-50 border-t bg-card shadow-lg"
       data-testid="sticky-footer-ad"
     >
-      <div className="max-w-7xl mx-auto px-4 py-2 flex items-center gap-3">
-        <div className="flex-1">
+      <div className="max-w-7xl mx-auto px-3 sm:px-4 py-2 flex items-center gap-2 sm:gap-3">
+        <div className="flex-1 min-w-0 overflow-hidden">
           <AdSenseAd
             adSlot="8901234567"
             adFormat="horizontal"
