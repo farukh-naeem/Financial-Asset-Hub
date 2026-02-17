@@ -3,6 +3,9 @@ import { createServer, type Server } from "http";
 import session from "express-session";
 import connectPgSimple from "connect-pg-simple";
 import bcrypt from "bcrypt";
+import multer from "multer";
+import path from "path";
+import fs from "fs";
 import { storage } from "./storage";
 import { pool } from "./db";
 import { insertBlogPostSchema } from "@shared/schema";
@@ -12,6 +15,31 @@ declare module "express-session" {
     adminId?: string;
   }
 }
+
+const uploadsDir = path.join(process.cwd(), "uploads");
+if (!fs.existsSync(uploadsDir)) {
+  fs.mkdirSync(uploadsDir, { recursive: true });
+}
+
+const upload = multer({
+  storage: multer.diskStorage({
+    destination: (_req, _file, cb) => cb(null, uploadsDir),
+    filename: (_req, file, cb) => {
+      const uniqueSuffix = Date.now() + "-" + Math.round(Math.random() * 1e9);
+      const ext = path.extname(file.originalname);
+      cb(null, uniqueSuffix + ext);
+    },
+  }),
+  limits: { fileSize: 5 * 1024 * 1024 },
+  fileFilter: (_req, file, cb) => {
+    const allowedTypes = ["image/jpeg", "image/png", "image/gif", "image/webp", "image/svg+xml"];
+    if (allowedTypes.includes(file.mimetype)) {
+      cb(null, true);
+    } else {
+      cb(new Error("Only image files are allowed"));
+    }
+  },
+});
 
 function requireAdmin(req: Request, res: Response, next: NextFunction) {
   if (!req.session.adminId) {
@@ -34,6 +62,15 @@ export async function registerRoutes(
       cookie: { secure: false, maxAge: 24 * 60 * 60 * 1000 },
     })
   );
+
+  app.use("/uploads", (req, res, next) => {
+    const filePath = path.join(uploadsDir, path.basename(req.path));
+    if (fs.existsSync(filePath)) {
+      res.sendFile(filePath);
+    } else {
+      res.status(404).json({ message: "File not found" });
+    }
+  });
 
   const ADMIN_USERNAME = "admin";
   const ensureAdmin = async () => {
@@ -80,6 +117,14 @@ export async function registerRoutes(
     }
   });
 
+  app.post("/api/admin/upload", requireAdmin, upload.single("image"), (req, res) => {
+    if (!req.file) {
+      return res.status(400).json({ message: "No file uploaded" });
+    }
+    const url = `/uploads/${req.file.filename}`;
+    res.json({ url, filename: req.file.filename });
+  });
+
   app.get("/api/blog", async (_req, res) => {
     const posts = await storage.getBlogPosts(true);
     res.json(posts);
@@ -96,6 +141,14 @@ export async function registerRoutes(
   app.get("/api/admin/blog", requireAdmin, async (_req, res) => {
     const posts = await storage.getBlogPosts(false);
     res.json(posts);
+  });
+
+  app.get("/api/admin/blog/stats", requireAdmin, async (_req, res) => {
+    const posts = await storage.getBlogPosts(false);
+    const total = posts.length;
+    const published = posts.filter((p) => p.published).length;
+    const drafts = total - published;
+    res.json({ total, published, drafts });
   });
 
   app.post("/api/admin/blog", requireAdmin, async (req, res) => {
