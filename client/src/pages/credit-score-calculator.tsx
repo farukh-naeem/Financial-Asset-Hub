@@ -15,7 +15,7 @@ import { Badge } from "@/components/ui/badge";
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function CreditScoreCalculator() {
-  usePageTitle("Credit Score Estimator | FinCalc", "Estimate your credit score range based on key financial factors. Understand what impacts your FICO score and how to improve it.");
+  usePageTitle("Credit Score Estimator | Calculate Finance", "Estimate your credit score range based on key financial factors. Understand what impacts your FICO score and how to improve it.");
   const [paymentHistory, setPaymentHistory] = useState("excellent");
   const [utilization, setUtilization] = useState(25);
   const [historyLength, setHistoryLength] = useState("7-15");

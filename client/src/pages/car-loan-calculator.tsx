@@ -11,7 +11,7 @@ import { PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, CartesianGrid, Toolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function CarLoanCalculator() {
-  usePageTitle("Car Loan Calculator | FinCalc", "Calculate your monthly car payment including price, down payment, trade-in value, and sales tax. Compare auto financing options.");
+  usePageTitle("Car Loan Calculator | Calculate Finance", "Calculate your monthly car payment including price, down payment, trade-in value, and sales tax. Compare auto financing options.");
   const [vehiclePrice, setVehiclePrice] = useState("35000");
   const [downPayment, setDownPayment] = useState("5000");
   const [tradeInValue, setTradeInValue] = useState("0");

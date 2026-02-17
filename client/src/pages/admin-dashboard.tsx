@@ -21,7 +21,7 @@ function slugify(text: string) {
 }
 
 export default function AdminDashboard() {
-  usePageTitle("Admin Dashboard | FinCalc");
+  usePageTitle("Admin Dashboard | Calculate Finance");
   const [, setLocation] = useLocation();
   const [editing, setEditing] = useState<BlogPost | null>(null);
   const [creating, setCreating] = useState(false);

@@ -59,7 +59,7 @@ const TAX_BRACKETS: Record<string, Array<{ min: number; max: number; rate: numbe
 };
 
 export default function TaxCalculator() {
-  usePageTitle("Tax Calculator - Federal Income Tax Estimator | FinCalc", "Estimate your federal income tax based on filing status, income, and deductions. See your effective tax rate and marginal bracket for 2024.");
+  usePageTitle("Tax Calculator - Federal Income Tax Estimator | Calculate Finance", "Estimate your federal income tax based on filing status, income, and deductions. See your effective tax rate and marginal bracket for 2024.");
   const [grossIncome, setGrossIncome] = useState("85000");
   const [filingStatus, setFilingStatus] = useState("single");
   const [deductionType, setDeductionType] = useState("standard");

@@ -11,7 +11,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function CollegeSavingsCalculator() {
-  usePageTitle("College Savings Calculator | FinCalc", "Estimate how much you need to save for college tuition. Account for education cost inflation and project your 529 plan growth.");
+  usePageTitle("College Savings Calculator | Calculate Finance", "Estimate how much you need to save for college tuition. Account for education cost inflation and project your 529 plan growth.");
   const [currentAge, setCurrentAge] = useState("5");
   const [collegeStartAge, setCollegeStartAge] = useState("18");
   const [currentSavings, setCurrentSavings] = useState("10000");

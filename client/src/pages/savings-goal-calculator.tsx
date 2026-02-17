@@ -11,7 +11,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function SavingsGoalCalculator() {
-  usePageTitle("Savings Goal Calculator | FinCalc", "Set a savings target and calculate how much you need to save each month or how long it will take to reach your goal.");
+  usePageTitle("Savings Goal Calculator | Calculate Finance", "Set a savings target and calculate how much you need to save each month or how long it will take to reach your goal.");
   const [savingsGoal, setSavingsGoal] = useState("25000");
   const [currentSavings, setCurrentSavings] = useState("5000");
   const [monthlyContribution, setMonthlyContribution] = useState("500");

@@ -11,7 +11,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(283, 75%, 42%)"];
 
 export default function RetirementSavingsCalculator() {
-  usePageTitle("Retirement Savings Calculator | FinCalc", "Estimate how much you need for retirement and whether you are on track to meet your savings goals.");
+  usePageTitle("Retirement Savings Calculator | Calculate Finance", "Estimate how much you need for retirement and whether you are on track to meet your savings goals.");
   const [currentAge, setCurrentAge] = useState("30");
   const [retirementAge, setRetirementAge] = useState("65");
   const [currentSavings, setCurrentSavings] = useState("50000");

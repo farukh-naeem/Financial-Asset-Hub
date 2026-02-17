@@ -11,7 +11,7 @@ import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip,
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)"];
 
 export default function SimpleSavingsCalculator() {
-  usePageTitle("Simple Savings Calculator | FinCalc", "Calculate how your savings grow with regular monthly deposits and compound interest.");
+  usePageTitle("Simple Savings Calculator | Calculate Finance", "Calculate how your savings grow with regular monthly deposits and compound interest.");
   const [initialDeposit, setInitialDeposit] = useState("5000");
   const [monthlyDeposit, setMonthlyDeposit] = useState("300");
   const [annualRate, setAnnualRate] = useState("4.5");

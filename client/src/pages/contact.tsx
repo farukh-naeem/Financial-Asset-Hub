@@ -14,8 +14,8 @@ import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
   usePageTitle(
-    "Contact Us | FinCalc",
-    "Have questions or feedback about FinCalc? Get in touch with our team. We would love to hear from you."
+    "Contact Us | Calculate Finance",
+    "Have questions or feedback about Calculate Finance? Get in touch with our team. We would love to hear from you."
   );
 
   const { toast } = useToast();
@@ -44,7 +44,7 @@ export default function Contact() {
     {
       icon: MessageSquare,
       title: "Feedback & Suggestions",
-      description: "Have ideas for new calculators or improvements? We value your feedback and use it to make FinCalc better for everyone.",
+      description: "Have ideas for new calculators or improvements? We value your feedback and use it to make Calculate Finance better for everyone.",
     },
     {
       icon: Mail,

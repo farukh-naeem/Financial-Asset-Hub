@@ -76,7 +76,7 @@ export default function CategoryPage() {
   const category = getCategoryBySlug(slug);
 
   usePageTitle(
-    category ? `${category.name} | FinCalc` : "FinCalc",
+    category ? `${category.name} | Calculate Finance` : "Calculate Finance",
     category?.description
   );
 

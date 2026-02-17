@@ -11,7 +11,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function InvestmentReturnCalculator() {
-  usePageTitle("Investment Return Calculator | FinCalc", "Calculate your total return on investment, annualized returns, and growth projection. Compare performance of different investments.");
+  usePageTitle("Investment Return Calculator | Calculate Finance", "Calculate your total return on investment, annualized returns, and growth projection. Compare performance of different investments.");
   const [initialInvestment, setInitialInvestment] = useState("10000");
   const [finalValue, setFinalValue] = useState("25000");
   const [duration, setDuration] = useState("5");

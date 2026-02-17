@@ -1,4 +1,4 @@
-# FinCalc - Financial Calculator Website
+# Calculate Finance - Financial Calculator Website
 
 ## Overview
 A modern, responsive financial calculator platform with 13 calculators across 5 categories, chart visualizations, dark mode, SEO-ready content, blog system with admin panel, and AdSense ad integration. Features a professional category-based navigation with dropdown menus.

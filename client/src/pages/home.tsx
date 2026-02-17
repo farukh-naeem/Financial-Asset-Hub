@@ -78,7 +78,7 @@ const howItWorks = [
 
 export default function Home() {
   usePageTitle(
-    "FinCalc - Free Financial Calculators | Mortgage, Loan, Investment Tools",
+    "Calculate Finance - Free Financial Calculators | Mortgage, Loan, Investment Tools",
     "Free online financial calculators for mortgages, loans, investments, retirement, and personal finance. Get instant results with interactive charts and expert guidance."
   );
   const [searchQuery, setSearchQuery] = useState("");
@@ -452,10 +452,10 @@ export default function Home() {
       >
         <div className="text-center mb-8">
           <h2 className="text-2xl md:text-3xl font-bold mb-2">
-            Why Users Trust FinCalc
+            Why Users Trust Calculate Finance
           </h2>
           <p className="text-muted-foreground max-w-xl mx-auto">
-            Thousands of individuals and families use FinCalc to make
+            Thousands of individuals and families use Calculate Finance to make
             important financial decisions every day.
           </p>
         </div>
@@ -463,7 +463,7 @@ export default function Home() {
           {[
             {
               quote:
-                "FinCalc helped me understand exactly how much I could afford before visiting the bank. The mortgage calculator breakdown was incredibly detailed.",
+                "Calculate Finance helped me understand exactly how much I could afford before visiting the bank. The mortgage calculator breakdown was incredibly detailed.",
               name: "Sarah M.",
               role: "First-Time Homebuyer",
               icon: Users,
@@ -540,7 +540,7 @@ export default function Home() {
               buying your first home, comparing auto loan offers, planning for
               retirement, or estimating your tax liability, having the right
               calculator at your fingertips can save you thousands of dollars and
-              countless hours of uncertainty. FinCalc provides 13 free,
+              countless hours of uncertainty. Calculate Finance provides 13 free,
               professional-grade financial calculators designed to give you the
               same analytical power used by financial advisors and mortgage
               brokers.
@@ -628,7 +628,7 @@ export default function Home() {
               Why Accuracy Matters
             </h3>
             <p>
-              All FinCalc tools use industry-standard financial formulas
+              All Calculate Finance tools use industry-standard financial formulas
               including standard amortization schedules, time-value-of-money
               calculations, and the latest federal tax brackets. Every calculator
               includes a formula explanation section so you can understand and

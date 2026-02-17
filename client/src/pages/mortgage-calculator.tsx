@@ -13,7 +13,7 @@ import { PieChart, Pie, Cell, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tool
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(33, 95%, 45%)", "hsl(142, 76%, 38%)", "hsl(283, 75%, 42%)"];
 
 export default function MortgageCalculator() {
-  usePageTitle("Mortgage Calculator | FinCalc", "Calculate your monthly mortgage payment including principal, interest, taxes, and insurance with our free mortgage calculator.");
+  usePageTitle("Mortgage Calculator | Calculate Finance", "Calculate your monthly mortgage payment including principal, interest, taxes, and insurance with our free mortgage calculator.");
   const [loanAmount, setLoanAmount] = useState("300000");
   const [interestRate, setInterestRate] = useState("6.5");
   const [loanTerm, setLoanTerm] = useState("30");

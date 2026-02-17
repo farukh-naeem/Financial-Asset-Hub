@@ -17,7 +17,7 @@ export default function BlogPostPage() {
   });
 
   usePageTitle(
-    post ? `${post.title} | FinCalc Blog` : "Blog | FinCalc",
+    post ? `${post.title} | Calculate Finance Blog` : "Blog | Calculate Finance",
     post?.metaDescription
   );
 

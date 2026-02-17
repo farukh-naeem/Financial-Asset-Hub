@@ -30,8 +30,8 @@ const values = [
 
 export default function About() {
   usePageTitle(
-    "About Us | FinCalc",
-    "Learn about FinCalc — free, accurate financial calculators for mortgages, loans, investments, and retirement planning."
+    "About Us | Calculate Finance",
+    "Learn about Calculate Finance — free, accurate financial calculators for mortgages, loans, investments, and retirement planning."
   );
 
   return (
@@ -45,9 +45,9 @@ export default function About() {
           <span className="text-foreground font-medium">About Us</span>
         </nav>
 
-        <h1 className="text-2xl md:text-3xl font-bold mb-3">About FinCalc</h1>
+        <h1 className="text-2xl md:text-3xl font-bold mb-3">About Calculate Finance</h1>
         <p className="text-muted-foreground text-sm md:text-base max-w-2xl mb-8 leading-relaxed">
-          FinCalc provides free, easy-to-use financial calculators that help you make smarter money decisions. From mortgage payments to retirement planning, our tools give you instant, reliable results with clear visual breakdowns.
+          Calculate Finance provides free, easy-to-use financial calculators that help you make smarter money decisions. From mortgage payments to retirement planning, our tools give you instant, reliable results with clear visual breakdowns.
         </p>
 
         <HorizontalAd className="my-6" />
@@ -59,7 +59,7 @@ export default function About() {
             Financial literacy should not be limited to those who can afford professional advice. Our mission is to put powerful financial planning tools in the hands of everyone, completely free of charge. We believe that when people understand the numbers behind their financial decisions, they make better choices that lead to greater financial security and peace of mind.
           </p>
           <p className="text-sm text-muted-foreground leading-relaxed">
-            FinCalc was built with a simple idea: the math behind your biggest financial decisions should be transparent, accessible, and easy to understand. Every calculator on our platform includes detailed explanations of the formulas used, worked examples, and frequently asked questions so you can learn as you plan.
+            Calculate Finance was built with a simple idea: the math behind your biggest financial decisions should be transparent, accessible, and easy to understand. Every calculator on our platform includes detailed explanations of the formulas used, worked examples, and frequently asked questions so you can learn as you plan.
           </p>
         </section>
 
@@ -89,7 +89,7 @@ export default function About() {
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-2">Our Calculators</h2>
           <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-            FinCalc currently offers five core calculators, each designed to address a critical area of personal finance:
+            Calculate Finance currently offers five core calculators, each designed to address a critical area of personal finance:
           </p>
           <ul className="text-sm text-muted-foreground leading-relaxed space-y-3 list-disc pl-5">
             <li><strong className="text-foreground">Mortgage Calculator</strong> — Estimate your monthly mortgage payments including principal, interest, property taxes, and insurance. View a full amortization schedule and cost breakdown chart.</li>
@@ -103,7 +103,7 @@ export default function About() {
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-2">How We Are Different</h2>
           <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-            Unlike many financial calculator websites, FinCalc focuses on education alongside computation. Every calculator page includes:
+            Unlike many financial calculator websites, Calculate Finance focuses on education alongside computation. Every calculator page includes:
           </p>
           <ul className="text-sm text-muted-foreground leading-relaxed space-y-2 list-disc pl-5">
             <li>Clear explanations of the formulas and methodology used</li>
@@ -122,7 +122,7 @@ export default function About() {
         <section>
           <h2 className="text-xl font-semibold mb-2">Important Disclaimer</h2>
           <p className="text-sm text-muted-foreground leading-relaxed">
-            The calculators and content on FinCalc are for informational and educational purposes only. Results are estimates based on the inputs you provide and standard financial formulas. They should not be considered personalized financial, tax, or legal advice. Actual results may vary based on lender terms, market conditions, taxes, fees, and other factors. We recommend consulting a qualified financial advisor before making significant financial decisions.
+            The calculators and content on Calculate Finance are for informational and educational purposes only. Results are estimates based on the inputs you provide and standard financial formulas. They should not be considered personalized financial, tax, or legal advice. Actual results may vary based on lender terms, market conditions, taxes, fees, and other factors. We recommend consulting a qualified financial advisor before making significant financial decisions.
           </p>
         </section>
         <StickyFooterAd />

@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function DebtToIncomeCalculator() {
-  usePageTitle("Debt-to-Income Ratio Calculator | FinCalc", "Calculate your DTI ratio to understand your borrowing capacity. Lenders use this key metric to evaluate mortgage and loan applications.");
+  usePageTitle("Debt-to-Income Ratio Calculator | Calculate Finance", "Calculate your DTI ratio to understand your borrowing capacity. Lenders use this key metric to evaluate mortgage and loan applications.");
   const [grossIncome, setGrossIncome] = useState("6000");
   const [mortgagePayment, setMortgagePayment] = useState("1500");
   const [carPayment, setCarPayment] = useState("350");

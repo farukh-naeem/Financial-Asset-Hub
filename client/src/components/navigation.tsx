@@ -22,10 +22,16 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto flex h-14 items-center justify-between gap-4 px-4 md:px-6">
         <Link href="/" data-testid="link-home">
           <div className="flex items-center gap-2 cursor-pointer">
-            <div className="flex items-center justify-center w-8 h-8 rounded-md bg-primary text-primary-foreground">
-              <Calculator className="h-4 w-4" />
+            <div className="relative flex items-center justify-center w-8 h-8 rounded-md bg-primary text-primary-foreground">
+              <span className="font-bold text-sm tracking-tight leading-none">CF</span>
+              <div className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-sm bg-primary/80 flex items-center justify-center">
+                <Calculator className="h-2 w-2" />
+              </div>
             </div>
-            <span className="font-semibold text-base hidden sm:inline">FinCalc</span>
+            <div className="hidden sm:flex flex-col leading-none">
+              <span className="font-bold text-sm tracking-tight">Calculate</span>
+              <span className="text-[10px] text-muted-foreground font-medium tracking-widest uppercase">Finance</span>
+            </div>
           </div>
         </Link>
 

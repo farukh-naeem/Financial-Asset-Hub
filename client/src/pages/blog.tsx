@@ -8,7 +8,7 @@ import { usePageTitle } from "@/hooks/use-page-title";
 import type { BlogPost } from "@shared/schema";
 
 export default function BlogList() {
-  usePageTitle("Financial Blog | FinCalc", "Read expert articles about mortgages, investing, retirement planning, and personal finance tips.");
+  usePageTitle("Financial Blog | Calculate Finance", "Read expert articles about mortgages, investing, retirement planning, and personal finance tips.");
 
   const { data: posts = [], isLoading } = useQuery<BlogPost[]>({
     queryKey: ["/api/blog"],

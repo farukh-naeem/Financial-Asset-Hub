@@ -11,7 +11,7 @@ import { PieChart, Pie, Cell, BarChart, Bar, XAxis, YAxis, CartesianGrid, Toolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(33, 95%, 45%)"];
 
 export default function LoanPaymentCalculator() {
-  usePageTitle("Loan Payment Calculator | FinCalc", "Calculate monthly payments for any type of loan. See how interest rates and terms affect your total cost.");
+  usePageTitle("Loan Payment Calculator | Calculate Finance", "Calculate monthly payments for any type of loan. See how interest rates and terms affect your total cost.");
   const [loanAmount, setLoanAmount] = useState("25000");
   const [interestRate, setInterestRate] = useState("7.5");
   const [loanTerm, setLoanTerm] = useState("5");

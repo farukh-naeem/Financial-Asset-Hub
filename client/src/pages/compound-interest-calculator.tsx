@@ -13,7 +13,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)"];
 
 export default function CompoundInterestCalculator() {
-  usePageTitle("Compound Interest Calculator | FinCalc", "See how your money grows over time with compound interest and regular contributions. Free compound interest calculator with charts.");
+  usePageTitle("Compound Interest Calculator | Calculate Finance", "See how your money grows over time with compound interest and regular contributions. Free compound interest calculator with charts.");
   const [principal, setPrincipal] = useState("10000");
   const [monthlyContribution, setMonthlyContribution] = useState("200");
   const [interestRate, setInterestRate] = useState("8");

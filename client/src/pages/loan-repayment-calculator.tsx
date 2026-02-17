@@ -11,7 +11,7 @@ import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip as RechartsToolti
 const COLORS = ["hsl(214, 95%, 42%)", "hsl(142, 76%, 38%)", "hsl(33, 95%, 45%)", "hsl(283, 75%, 42%)"];
 
 export default function LoanRepaymentCalculator() {
-  usePageTitle("Loan Repayment Calculator | FinCalc", "See how extra payments can reduce your loan term and save thousands in interest. Plan your loan payoff strategy.");
+  usePageTitle("Loan Repayment Calculator | Calculate Finance", "See how extra payments can reduce your loan term and save thousands in interest. Plan your loan payoff strategy.");
   const [loanAmount, setLoanAmount] = useState("25000");
   const [interestRate, setInterestRate] = useState("6.5");
   const [loanTerm, setLoanTerm] = useState("5");

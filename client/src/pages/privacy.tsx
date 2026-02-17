@@ -6,8 +6,8 @@ import { HorizontalAd, NativeAd, NativeAdGrid, InArticleAd, StickyFooterAd } fro
 
 export default function Privacy() {
   usePageTitle(
-    "Privacy Policy | FinCalc",
-    "Read our privacy policy to understand how FinCalc handles your data and protects your privacy."
+    "Privacy Policy | Calculate Finance",
+    "Read our privacy policy to understand how Calculate Finance handles your data and protects your privacy."
   );
 
   return (
@@ -28,14 +28,14 @@ export default function Privacy() {
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Introduction</h2>
             <p>
-              FinCalc ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard information when you use our website and financial calculator tools. By using FinCalc, you agree to the practices described in this policy.
+              Calculate Finance ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard information when you use our website and financial calculator tools. By using Calculate Finance, you agree to the practices described in this policy.
             </p>
           </section>
 
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Information We Do Not Collect</h2>
             <p className="mb-3">
-              FinCalc is designed with your privacy as a priority. Our financial calculators operate entirely within your web browser. This means:
+              Calculate Finance is designed with your privacy as a priority. Our financial calculators operate entirely within your web browser. This means:
             </p>
             <ul className="list-disc pl-5 space-y-2">
               <li>We do not collect, store, or transmit any financial data you enter into our calculators. All calculations happen locally on your device.</li>
@@ -61,7 +61,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Third-Party Advertising</h2>
             <p className="mb-3">
-              FinCalc uses Google AdSense to display advertisements. Google and its advertising partners may use cookies and similar technologies to serve ads based on your prior visits to our site or other websites. Specifically:
+              Calculate Finance uses Google AdSense to display advertisements. Google and its advertising partners may use cookies and similar technologies to serve ads based on your prior visits to our site or other websites. Specifically:
             </p>
             <ul className="list-disc pl-5 space-y-2">
               <li>Google uses cookies (such as the DART cookie) to serve ads based on your browsing history.</li>
@@ -99,7 +99,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Children's Privacy</h2>
             <p>
-              FinCalc is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take steps to delete such information.
+              Calculate Finance is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us and we will take steps to delete such information.
             </p>
           </section>
 

@@ -9,7 +9,7 @@ import { apiRequest } from "@/lib/queryClient";
 import { usePageTitle } from "@/hooks/use-page-title";
 
 export default function AdminLogin() {
-  usePageTitle("Admin Login | FinCalc");
+  usePageTitle("Admin Login | Calculate Finance");
   const [, setLocation] = useLocation();
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
