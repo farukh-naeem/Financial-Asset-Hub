@@ -4,6 +4,7 @@
 A modern, responsive financial calculator platform with 13 calculators across 5 categories, chart visualizations, dark mode, SEO-ready content, blog system with professional admin panel, and ad-free design. Features professional category-based navigation with dropdown menus.
 
 ## Recent Changes
+- 2026-02-17: Blog pages redesign — featured hero post, category filters, search, reading time, grid card layout, reading progress bar, table of contents, share buttons, related posts, tags display, category & tags in admin editor
 - 2026-02-17: Comprehensive admin dashboard upgrade — TipTap rich text editor, image upload (multer), meta title/description with character counters, SEO preview, post search/filter, stats overview, duplicate post, tabbed editor (Editor/SEO/Preview), cover image upload + URL support
 - 2026-02-17: Fixed navigation dropdown positioning — dropdowns now open directly below each trigger item
 - 2026-02-17: Removed all advertisements from the site
@@ -20,7 +21,7 @@ A modern, responsive financial calculator platform with 13 calculators across 5 
 
 ### Database
 - `users` table — admin users (default: admin/admin123)
-- `blog_posts` table — blog articles with title, slug, content, excerpt, metaTitle, metaDescription, coverImage, published, createdAt, updatedAt
+- `blog_posts` table — blog articles with title, slug, content, excerpt, metaTitle, metaDescription, coverImage, category, tags[], published, createdAt, updatedAt
 - Session store via connect-pg-simple
 
 ### File Uploads

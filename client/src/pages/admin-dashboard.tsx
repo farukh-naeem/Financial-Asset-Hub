@@ -82,6 +82,8 @@ export default function AdminDashboard() {
         metaTitle: post.metaTitle,
         metaDescription: post.metaDescription,
         coverImage: post.coverImage,
+        category: post.category,
+        tags: post.tags,
         published: false,
       });
       queryClient.invalidateQueries({ queryKey: ["/api/admin/blog"] });
@@ -376,6 +378,8 @@ function BlogEditor({ post, onClose }: { post: BlogPost | null; onClose: () => v
   const [metaTitle, setMetaTitle] = useState(post?.metaTitle || "");
   const [metaDescription, setMetaDescription] = useState(post?.metaDescription || "");
   const [coverImage, setCoverImage] = useState(post?.coverImage || "");
+  const [category, setCategory] = useState(post?.category || "");
+  const [tagsInput, setTagsInput] = useState((post?.tags || []).join(", "));
   const [published, setPublished] = useState(post?.published ?? false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
@@ -423,6 +427,10 @@ function BlogEditor({ post, onClose }: { post: BlogPost | null; onClose: () => v
     const isPublished = publishOverride !== undefined ? publishOverride : published;
     if (publishOverride !== undefined) setPublished(isPublished);
     try {
+      const parsedTags = tagsInput
+        .split(",")
+        .map((t) => t.trim().toLowerCase().replace(/\s+/g, "-"))
+        .filter(Boolean);
       const body = {
         title,
         slug,
@@ -431,6 +439,8 @@ function BlogEditor({ post, onClose }: { post: BlogPost | null; onClose: () => v
         metaTitle: metaTitle || null,
         metaDescription: metaDescription || excerpt || title,
         coverImage: coverImage || null,
+        category: category || null,
+        tags: parsedTags.length > 0 ? parsedTags : null,
         published: isPublished,
       };
       if (post) {
@@ -664,6 +674,41 @@ function BlogEditor({ post, onClose }: { post: BlogPost | null; onClose: () => v
                   <p className="text-xs text-muted-foreground mt-1">
                     {excerpt.length}/160 characters
                   </p>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader className="p-4 pb-2">
+                  <CardTitle className="text-sm">Category & Tags</CardTitle>
+                </CardHeader>
+                <CardContent className="p-4 pt-0 space-y-3">
+                  <div className="space-y-1">
+                    <Label className="text-xs">Category</Label>
+                    <select
+                      value={category}
+                      onChange={(e) => setCategory(e.target.value)}
+                      className="flex h-9 w-full rounded-md border border-input bg-background px-3 py-1 text-sm shadow-sm transition-colors placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                      data-testid="select-post-category"
+                    >
+                      <option value="">Select category...</option>
+                      <option value="Personal Finance">Personal Finance</option>
+                      <option value="Investing">Investing</option>
+                      <option value="Loans & Debt">Loans & Debt</option>
+                      <option value="Mortgage & Real Estate">Mortgage & Real Estate</option>
+                      <option value="Saving & Planning">Saving & Planning</option>
+                    </select>
+                  </div>
+                  <div className="space-y-1">
+                    <Label className="text-xs">Tags</Label>
+                    <Input
+                      value={tagsInput}
+                      onChange={(e) => setTagsInput(e.target.value)}
+                      placeholder="budgeting, savings, investing"
+                      className="text-xs"
+                      data-testid="input-post-tags"
+                    />
+                    <p className="text-[10px] text-muted-foreground">Comma separated</p>
+                  </div>
                 </CardContent>
               </Card>
 
