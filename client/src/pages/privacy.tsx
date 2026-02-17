@@ -2,7 +2,6 @@ import { Link } from "wouter";
 import { ChevronRight } from "lucide-react";
 import { usePageTitle } from "@/hooks/use-page-title";
 import { Layout } from "@/components/layout";
-import { HorizontalAd, NativeAd, NativeAdGrid, InArticleAd, StickyFooterAd } from "@/components/adsense-ad";
 
 export default function Privacy() {
   usePageTitle(
@@ -45,9 +44,6 @@ export default function Privacy() {
             </ul>
           </section>
 
-          <HorizontalAd className="my-4" />
-          <NativeAd variant="inline" />
-
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Information We May Collect</h2>
             <p className="mb-3">While we do not collect personal financial data, we may collect limited information to improve our service:</p>
@@ -85,9 +81,6 @@ export default function Privacy() {
               You can configure your browser to reject cookies or alert you when cookies are being sent. Please note that disabling cookies may affect some features of the site.
             </p>
           </section>
-
-          <HorizontalAd className="my-4" />
-          <InArticleAd />
 
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-2">Data Security</h2>
@@ -127,10 +120,8 @@ export default function Privacy() {
               to get in touch with us.
             </p>
           </section>
-          <NativeAdGrid count={3} />
         </div>
       </div>
-      <StickyFooterAd />
     </Layout>
   );
 }

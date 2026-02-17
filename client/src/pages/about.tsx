@@ -3,7 +3,6 @@ import { ChevronRight, Calculator, Target, Shield, Users } from "lucide-react";
 import { usePageTitle } from "@/hooks/use-page-title";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout";
-import { HorizontalAd, NativeAd, NativeAdGrid, InArticleAd, StickyFooterAd } from "@/components/adsense-ad";
 
 const values = [
   {
@@ -50,9 +49,6 @@ export default function About() {
           Calculate Finance provides free, easy-to-use financial calculators that help you make smarter money decisions. From mortgage payments to retirement planning, our tools give you instant, reliable results with clear visual breakdowns.
         </p>
 
-        <HorizontalAd className="my-6" />
-        <NativeAd variant="recommendation" />
-
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-2">Our Mission</h2>
           <p className="text-sm text-muted-foreground leading-relaxed mb-4">
@@ -62,8 +58,6 @@ export default function About() {
             Calculate Finance was built with a simple idea: the math behind your biggest financial decisions should be transparent, accessible, and easy to understand. Every calculator on our platform includes detailed explanations of the formulas used, worked examples, and frequently asked questions so you can learn as you plan.
           </p>
         </section>
-
-        <InArticleAd />
 
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-4">What We Stand For</h2>
@@ -83,8 +77,6 @@ export default function About() {
             ))}
           </div>
         </section>
-
-        <HorizontalAd className="my-6" />
 
         <section className="mb-10">
           <h2 className="text-xl font-semibold mb-2">Our Calculators</h2>
@@ -117,15 +109,12 @@ export default function About() {
           </p>
         </section>
 
-        <NativeAdGrid count={3} />
-
         <section>
           <h2 className="text-xl font-semibold mb-2">Important Disclaimer</h2>
           <p className="text-sm text-muted-foreground leading-relaxed">
             The calculators and content on Calculate Finance are for informational and educational purposes only. Results are estimates based on the inputs you provide and standard financial formulas. They should not be considered personalized financial, tax, or legal advice. Actual results may vary based on lender terms, market conditions, taxes, fees, and other factors. We recommend consulting a qualified financial advisor before making significant financial decisions.
           </p>
         </section>
-        <StickyFooterAd />
       </div>
     </Layout>
   );

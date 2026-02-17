@@ -19,17 +19,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Layout } from "@/components/layout";
-import {
-  HorizontalAd,
-  InArticleAd,
-  NativeAd,
-  NativeAdGrid,
-  MultiplexAd,
-  InFeedAd,
-  StickyFooterAd,
-  InterstitialAd,
-  LargeRectangleAd,
-} from "@/components/adsense-ad";
 import { categories, getAllCalculators } from "@/lib/calculator-data";
 
 import heroImage from "../assets/images/hero-finance.jpg";
@@ -209,15 +198,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Ad after hero */}
-      <div className="max-w-7xl mx-auto px-4 md:px-6 pt-6">
-        <HorizontalAd />
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <NativeAd variant="sponsored" />
-      </div>
-
       {/* Category Sections with Images */}
       <section
         className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16"
@@ -293,22 +273,11 @@ export default function Home() {
                     </div>
                   </CardContent>
                 </Card>
-                {index === 1 && <InFeedAd />}
-                {index === 2 && <NativeAd variant="inline" />}
-                {index === 3 && <InArticleAd />}
               </div>
             );
           })}
         </div>
       </section>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <HorizontalAd />
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <NativeAdGrid count={3} />
-      </div>
 
       {/* How It Works */}
       <section
@@ -344,10 +313,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <InArticleAd />
-      </div>
 
       {/* Trust / Industry Section with Image */}
       <section
@@ -389,14 +354,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <HorizontalAd />
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <NativeAd variant="recommendation" />
-      </div>
 
       {/* All Calculators Grid */}
       <section
@@ -440,10 +397,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <MultiplexAd />
-      </div>
 
       {/* Social Proof */}
       <section
@@ -515,14 +468,6 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <HorizontalAd />
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <NativeAd variant="inline" />
-      </div>
-
       {/* SEO Content Section */}
       <section
         className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16"
@@ -575,8 +520,6 @@ export default function Home() {
               payoff timeline - sometimes by years.
             </p>
 
-            <InArticleAd />
-
             <h3 className="text-lg font-semibold text-foreground">
               Investment & Wealth Building
             </h3>
@@ -622,8 +565,6 @@ export default function Home() {
               withholdings.
             </p>
 
-            <NativeAd variant="sponsored" />
-
             <h3 className="text-lg font-semibold text-foreground">
               Why Accuracy Matters
             </h3>
@@ -639,14 +580,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <LargeRectangleAd />
-      </div>
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6">
-        <NativeAdGrid count={3} />
-      </div>
 
       {/* CTA Section */}
       <section className="bg-primary text-primary-foreground py-12 md:py-16" data-testid="section-cta">
@@ -686,8 +619,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <StickyFooterAd />
-      <InterstitialAd />
     </Layout>
   );
 }

@@ -3,7 +3,6 @@ import { Link } from "wouter";
 import { Calendar, ArrowRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout";
-import { HorizontalAd, InArticleAd, NativeAd, NativeAdGrid, StickyFooterAd, InFeedAd } from "@/components/adsense-ad";
 import { usePageTitle } from "@/hooks/use-page-title";
 import type { BlogPost } from "@shared/schema";
 
@@ -23,8 +22,6 @@ export default function BlogList() {
             Expert articles and guides on mortgages, investing, retirement planning, and personal finance.
           </p>
         </div>
-
-        <HorizontalAd />
 
         {isLoading ? (
           <div className="space-y-4">
@@ -78,17 +75,11 @@ export default function BlogList() {
                     </CardContent>
                   </Card>
                 </Link>
-                {index === 2 && <HorizontalAd />}
-                {index === 4 && <NativeAd variant="inline" />}
-                {index === 6 && <InFeedAd />}
               </div>
             ))}
           </div>
         )}
 
-        <HorizontalAd />
-        <NativeAdGrid count={3} />
-        <StickyFooterAd />
       </div>
     </Layout>
   );

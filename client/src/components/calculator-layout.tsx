@@ -1,18 +1,6 @@
 import { Link } from "wouter";
 import { ChevronRight } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import {
-  HorizontalAd,
-  InArticleAd,
-  SidebarAdStack,
-  NativeAd,
-  NativeAdGrid,
-  MultiplexAd,
-  StickyFooterAd,
-  InFeedAd,
-  LargeRectangleAd,
-  RelatedCalculatorsAd,
-} from "@/components/adsense-ad";
 
 interface FAQ {
   question: string;
@@ -72,10 +60,8 @@ export function CalculatorLayout({
         <p className="text-muted-foreground text-sm md:text-base max-w-2xl">{description}</p>
       </div>
 
-      <HorizontalAd />
-
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 md:gap-6 mb-6">
-        <div className="lg:col-span-8 min-w-0">
+      <div className="grid grid-cols-1 gap-4 md:gap-6 mb-6">
+        <div className="min-w-0">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-6">
             <div className="space-y-4 min-w-0">
               {inputSection}
@@ -85,43 +71,27 @@ export function CalculatorLayout({
             </div>
           </div>
 
-          <NativeAd variant="inline" />
-
           {chartSection && (
             <div className="mb-6 min-w-0 overflow-x-auto">
               {chartSection}
             </div>
           )}
-
-          <InArticleAd />
-        </div>
-
-        <div className="lg:col-span-4 hidden lg:block">
-          <SidebarAdStack currentSlug={slug} />
         </div>
       </div>
-
-      <HorizontalAd />
 
       {tableSection && (
         <div className="mb-10 min-w-0">
           {tableSection}
-          <InFeedAd />
         </div>
       )}
 
-      <NativeAdGrid count={3} />
-
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 md:gap-6 mb-10">
-        <div className="lg:col-span-8 space-y-8 min-w-0">
+      <div className="space-y-8 mb-10">
           <section>
             <h2 className="text-lg sm:text-xl font-semibold mb-3">How It Works</h2>
             <div className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line break-words">
               {formulaExplanation}
             </div>
           </section>
-
-          <InArticleAd />
 
           <section>
             <h2 className="text-lg sm:text-xl font-semibold mb-3">Example Calculation</h2>
@@ -130,8 +100,6 @@ export function CalculatorLayout({
             </div>
           </section>
 
-          <NativeAd variant="sponsored" />
-
           <section>
             <h2 className="text-lg sm:text-xl font-semibold mb-3">Understanding {title.replace(" Calculator", "")}</h2>
             <div className="text-sm text-muted-foreground leading-relaxed space-y-4">
@@ -139,15 +107,11 @@ export function CalculatorLayout({
                 <p key={i}>{p}</p>
               ))}
 
-              <InArticleAd />
-
               {longFormParagraphs.slice(midPoint).map((p, i) => (
                 <p key={i + midPoint}>{p}</p>
               ))}
             </div>
           </section>
-
-          <MultiplexAd />
 
           <section>
             <h2 className="text-lg sm:text-xl font-semibold mb-3">Frequently Asked Questions</h2>
@@ -164,28 +128,7 @@ export function CalculatorLayout({
               ))}
             </Accordion>
           </section>
-
-          <HorizontalAd />
-
-          <RelatedCalculatorsAd currentSlug={slug} />
-
-          <LargeRectangleAd />
-        </div>
-
-        <div className="lg:col-span-4 hidden lg:block">
-          <div className="sticky top-20 space-y-4">
-            <SidebarAdStack currentSlug={slug} />
-            <NativeAd variant="recommendation" />
-          </div>
-        </div>
       </div>
-
-      <div className="lg:hidden">
-        <NativeAdGrid count={3} />
-        <RelatedCalculatorsAd currentSlug={slug} />
-      </div>
-
-      <StickyFooterAd />
     </div>
   );
 }

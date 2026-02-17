@@ -3,7 +3,6 @@ import { useRoute, Link } from "wouter";
 import { Calendar, ChevronRight, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Layout } from "@/components/layout";
-import { HorizontalAd, InArticleAd, NativeAd, NativeAdGrid, StickyFooterAd, MultiplexAd, RelatedCalculatorsAd } from "@/components/adsense-ad";
 import { usePageTitle } from "@/hooks/use-page-title";
 import type { BlogPost } from "@shared/schema";
 
@@ -86,18 +85,11 @@ export default function BlogPostPage() {
           />
         )}
 
-        <HorizontalAd />
-        <NativeAd variant="sponsored" />
-
         <div
           className="prose prose-sm sm:prose dark:prose-invert max-w-none mb-8 [&>h2]:text-xl [&>h2]:font-semibold [&>h2]:mt-8 [&>h2]:mb-3 [&>h3]:text-lg [&>h3]:font-semibold [&>h3]:mt-6 [&>h3]:mb-2 [&>p]:text-sm [&>p]:leading-relaxed [&>p]:text-muted-foreground [&>p]:mb-4 [&>ul]:text-sm [&>ul]:text-muted-foreground [&>ol]:text-sm [&>ol]:text-muted-foreground [&>li]:mb-1"
           dangerouslySetInnerHTML={{ __html: post.content }}
           data-testid="blog-content"
         />
-
-        <InArticleAd />
-        <NativeAdGrid count={3} />
-        <MultiplexAd />
 
         <div className="border-t pt-6 mt-8">
           <Link href="/blog">
@@ -106,7 +98,6 @@ export default function BlogPostPage() {
             </Button>
           </Link>
         </div>
-        <StickyFooterAd />
       </article>
     </Layout>
   );
