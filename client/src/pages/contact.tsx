@@ -9,7 +9,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Layout } from "@/components/layout";
-import { HorizontalAd } from "@/components/adsense-ad";
+import { HorizontalAd, NativeAd, NativeAdGrid, StickyFooterAd } from "@/components/adsense-ad";
 import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
@@ -84,6 +84,7 @@ export default function Contact() {
         </div>
 
         <HorizontalAd className="my-6" />
+        <NativeAd variant="recommendation" />
 
         <div className="max-w-2xl">
           <h2 className="text-xl font-semibold mb-4">Send Us a Message</h2>
@@ -193,6 +194,8 @@ export default function Contact() {
             </div>
           </div>
         </section>
+        <NativeAdGrid count={3} />
+        <StickyFooterAd />
       </div>
     </Layout>
   );

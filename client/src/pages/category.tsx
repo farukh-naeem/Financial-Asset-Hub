@@ -3,7 +3,7 @@ import { ArrowRight, ChevronRight, Lightbulb } from "lucide-react";
 import { usePageTitle } from "@/hooks/use-page-title";
 import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout";
-import { HorizontalAd, InArticleAd } from "@/components/adsense-ad";
+import { HorizontalAd, InArticleAd, NativeAd, NativeAdGrid, StickyFooterAd, MultiplexAd, RelatedCalculatorsAd } from "@/components/adsense-ad";
 import { getCategoryBySlug } from "@/lib/calculator-data";
 
 interface CategoryContent {
@@ -114,6 +114,7 @@ export default function CategoryPage() {
         )}
 
         <HorizontalAd className="my-4" />
+        <NativeAd variant="sponsored" />
 
         <h2 className="text-lg font-semibold mb-4">Available Calculators</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
@@ -143,6 +144,7 @@ export default function CategoryPage() {
         {content && (
           <>
             <InArticleAd />
+            <NativeAdGrid count={3} />
 
             <section className="max-w-3xl mb-10">
               <div className="flex items-center gap-2 mb-3">
@@ -166,9 +168,12 @@ export default function CategoryPage() {
               <p className="text-sm text-muted-foreground leading-relaxed">
                 {content.learnMore}
               </p>
+              <HorizontalAd />
+              <MultiplexAd />
             </section>
           </>
         )}
+        <StickyFooterAd />
       </div>
     </Layout>
   );

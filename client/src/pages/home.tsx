@@ -19,7 +19,17 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Layout } from "@/components/layout";
-import { HorizontalAd } from "@/components/adsense-ad";
+import {
+  HorizontalAd,
+  InArticleAd,
+  NativeAd,
+  NativeAdGrid,
+  MultiplexAd,
+  InFeedAd,
+  StickyFooterAd,
+  InterstitialAd,
+  LargeRectangleAd,
+} from "@/components/adsense-ad";
 import { categories, getAllCalculators } from "@/lib/calculator-data";
 
 import heroImage from "../assets/images/hero-finance.jpg";
@@ -199,8 +209,13 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Ad after hero */}
       <div className="max-w-7xl mx-auto px-4 md:px-6 pt-6">
         <HorizontalAd />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <NativeAd variant="sponsored" />
       </div>
 
       {/* Category Sections with Images */}
@@ -224,60 +239,64 @@ export default function Home() {
             const imgSrc = categoryImages[cat.id];
             const isReversed = index % 2 === 1;
             return (
-              <Card
-                key={cat.id}
-                className="overflow-visible"
-                data-testid={`card-category-${cat.id}`}
-              >
-                <CardContent className="p-0">
-                  <div
-                    className={`flex flex-col ${isReversed ? "md:flex-row-reverse" : "md:flex-row"}`}
-                  >
-                    <div className="md:w-2/5 relative">
-                      <img
-                        src={imgSrc}
-                        alt={cat.name}
-                        className={`w-full h-48 md:h-full object-cover ${
-                          isReversed
-                            ? "md:rounded-r-md"
-                            : "md:rounded-l-md"
-                        } rounded-t-md md:rounded-t-none`}
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent md:hidden" />
-                    </div>
-                    <div className="md:w-3/5 p-5 md:p-8 flex flex-col justify-center">
-                      <div className="flex items-center gap-2 mb-2">
-                        <cat.icon className="h-5 w-5 text-primary" />
-                        <h3 className="text-lg md:text-xl font-bold">
-                          {cat.name}
-                        </h3>
+              <div key={cat.id}>
+                <Card
+                  className="overflow-visible"
+                  data-testid={`card-category-${cat.id}`}
+                >
+                  <CardContent className="p-0">
+                    <div
+                      className={`flex flex-col ${isReversed ? "md:flex-row-reverse" : "md:flex-row"}`}
+                    >
+                      <div className="md:w-2/5 relative">
+                        <img
+                          src={imgSrc}
+                          alt={cat.name}
+                          className={`w-full h-48 md:h-full object-cover ${
+                            isReversed
+                              ? "md:rounded-r-md"
+                              : "md:rounded-l-md"
+                          } rounded-t-md md:rounded-t-none`}
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent md:hidden" />
                       </div>
-                      <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
-                        {cat.description}
-                      </p>
-                      <div className="flex flex-wrap gap-2 mb-4">
-                        {cat.calculators.map((calc) => (
-                          <Link key={calc.slug} href={`/${calc.slug}`}>
-                            <Badge
-                              variant="secondary"
-                              className="cursor-pointer"
-                              data-testid={`badge-calc-${calc.id}`}
-                            >
-                              {calc.name}
-                            </Badge>
-                          </Link>
-                        ))}
+                      <div className="md:w-3/5 p-5 md:p-8 flex flex-col justify-center">
+                        <div className="flex items-center gap-2 mb-2">
+                          <cat.icon className="h-5 w-5 text-primary" />
+                          <h3 className="text-lg md:text-xl font-bold">
+                            {cat.name}
+                          </h3>
+                        </div>
+                        <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
+                          {cat.description}
+                        </p>
+                        <div className="flex flex-wrap gap-2 mb-4">
+                          {cat.calculators.map((calc) => (
+                            <Link key={calc.slug} href={`/${calc.slug}`}>
+                              <Badge
+                                variant="secondary"
+                                className="cursor-pointer"
+                                data-testid={`badge-calc-${calc.id}`}
+                              >
+                                {calc.name}
+                              </Badge>
+                            </Link>
+                          ))}
+                        </div>
+                        <Link href={`/${cat.slug}`}>
+                          <Button variant="outline" size="sm" data-testid={`button-view-${cat.id}`}>
+                            View All {cat.name}
+                            <ArrowRight className="h-3.5 w-3.5 ml-1" />
+                          </Button>
+                        </Link>
                       </div>
-                      <Link href={`/${cat.slug}`}>
-                        <Button variant="outline" size="sm" data-testid={`button-view-${cat.id}`}>
-                          View All {cat.name}
-                          <ArrowRight className="h-3.5 w-3.5 ml-1" />
-                        </Button>
-                      </Link>
                     </div>
-                  </div>
-                </CardContent>
-              </Card>
+                  </CardContent>
+                </Card>
+                {index === 1 && <InFeedAd />}
+                {index === 2 && <NativeAd variant="inline" />}
+                {index === 3 && <InArticleAd />}
+              </div>
             );
           })}
         </div>
@@ -285,6 +304,10 @@ export default function Home() {
 
       <div className="max-w-7xl mx-auto px-4 md:px-6">
         <HorizontalAd />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <NativeAdGrid count={3} />
       </div>
 
       {/* How It Works */}
@@ -321,6 +344,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <InArticleAd />
+      </div>
 
       {/* Trust / Industry Section with Image */}
       <section
@@ -362,6 +389,14 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <HorizontalAd />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <NativeAd variant="recommendation" />
+      </div>
 
       {/* All Calculators Grid */}
       <section
@@ -405,6 +440,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <MultiplexAd />
+      </div>
 
       {/* Social Proof */}
       <section
@@ -480,6 +519,10 @@ export default function Home() {
         <HorizontalAd />
       </div>
 
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <NativeAd variant="inline" />
+      </div>
+
       {/* SEO Content Section */}
       <section
         className="max-w-7xl mx-auto px-4 md:px-6 py-12 md:py-16"
@@ -532,6 +575,8 @@ export default function Home() {
               payoff timeline - sometimes by years.
             </p>
 
+            <InArticleAd />
+
             <h3 className="text-lg font-semibold text-foreground">
               Investment & Wealth Building
             </h3>
@@ -577,6 +622,8 @@ export default function Home() {
               withholdings.
             </p>
 
+            <NativeAd variant="sponsored" />
+
             <h3 className="text-lg font-semibold text-foreground">
               Why Accuracy Matters
             </h3>
@@ -592,6 +639,14 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <LargeRectangleAd />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <NativeAdGrid count={3} />
+      </div>
 
       {/* CTA Section */}
       <section className="bg-primary text-primary-foreground py-12 md:py-16" data-testid="section-cta">
@@ -631,6 +686,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <StickyFooterAd />
+      <InterstitialAd />
     </Layout>
   );
 }
