@@ -49,4 +49,4 @@ Allow: /
 User-agent: LinkedInBot
 Allow: /
 
-Sitemap: https://calculatefinance.com/sitemap.xml
+Sitemap: https://calculatefinance.net/sitemap.xml

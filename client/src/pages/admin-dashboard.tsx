@@ -772,7 +772,7 @@ function BlogEditor({ post, onClose }: { post: BlogPost | null; onClose: () => v
                     {seoTitleDisplay} | Calculate Finance
                   </p>
                   <p className="text-green-700 dark:text-green-500 text-xs truncate" data-testid="text-seo-url">
-                    calculatefinance.com/blog/{seoSlugDisplay}
+                    calculatefinance.net/blog/{seoSlugDisplay}
                   </p>
                   <p className="text-sm text-muted-foreground line-clamp-2" data-testid="text-seo-desc">
                     {seoDescDisplay}
